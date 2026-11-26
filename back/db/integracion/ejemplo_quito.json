@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "origen": "Reporte USO DE AULAS",
+  "periodo": "B26",
+  "generadoEn": "2026-11-26T15:00:00-05:00",
+  "aulas": [
+    {
+      "idOrigen": 116,
+      "codigo": "QT-A1",
+      "campus": "Eugenio Espejo",
+      "nombre": "QUITO - AULA A1",
+      "capacidad": 35,
+      "sesiones": [
+        { "dia": "lunes", "horaInicio": "07:00", "horaFin": "07:59", "carrera": "MEDICINA", "materia": "ANATOMIA I", "docente": "POR DEFINIR", "modalidad": "TEORIA", "nivel": "1RO", "paralelo": "01" },
+        { "dia": "lunes", "horaInicio": "08:00", "horaFin": "08:59", "carrera": "MEDICINA", "materia": "ANATOMIA I", "docente": "POR DEFINIR", "modalidad": "TEORIA", "nivel": "1RO", "paralelo": "01" },
+        { "dia": "miercoles", "horaInicio": "18:30", "horaFin": "20:29", "carrera": "DERECHO", "materia": "DERECHO CIVIL", "docente": "NOMBRE DEL DOCENTE", "nivel": "3RO", "paralelo": "02" }
+      ]
+    },
+    {
+      "idOrigen": 359,
+      "codigo": "QT-LAB-SALUDMEN",
+      "campus": "Eugenio Espejo",
+      "sesiones": []
+    }
+  ]
+}

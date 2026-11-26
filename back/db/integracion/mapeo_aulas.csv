@@ -1,0 +1,215 @@
+codigo_qr,campus,id_origen,nombre_en_reporte,estado
+A1,Manuela Sáenz,37,MATRIZ - AGR - AULA A1,ok
+A2,Manuela Sáenz,38,MATRIZ - AGR - AULA A2,ok
+A3,Manuela Sáenz,39,MATRIZ - AGR - AULA A3,ok
+A4,Manuela Sáenz,40,MATRIZ - AGR - AULA A4,ok
+A5,Manuela Sáenz,41,MATRIZ - AGR - AULA A5,ok
+B1,Manuela Sáenz,56,MATRIZ - AGR - AULA B1,ok
+B2,Manuela Sáenz,57,MATRIZ - AGR - AULA B2,ok
+B3,Manuela Sáenz,58,MATRIZ - AGR - AULA B3,ok
+B4,Manuela Sáenz,303,MATRIZ - AGR - AULA B4,confirmar (también existe LABORATORIO AUDIO B4 - 59)
+B5,Manuela Sáenz,287,MATRIZ - AGR - AULA B5,confirmar (también existe CAMARA DE GESEL - B5 - 341)
+B6,Manuela Sáenz,60,MATRIZ - AGR - LABORATORIO DE COMPUTACIÓN DISEÑO B6,confirmar (nuestro PDF decía LABORATORIO B6 MAC)
+B7,Manuela Sáenz,61,MATRIZ - AGR - AULA B7,ok
+B8,Manuela Sáenz,62,MATRIZ - AGR - LABORATORIO DE COMPUTACIÓN B8,ok (horario del PDF coincide)
+B9,Manuela Sáenz,63,MATRIZ - AGR - LABORATORIO DE COMPUTACIÓN B9,confirmar
+C1,Manuela Sáenz,67,MATRIZ - AGR - AULA C1,ok
+C2,Manuela Sáenz,68,MATRIZ - AGR - AULA C2,ok
+C3,Manuela Sáenz,69,MATRIZ - AGR - AULA C3,ok
+C4,Manuela Sáenz,70,MATRIZ - AGR - AULA C4,ok
+C5,Manuela Sáenz,71,MATRIZ - AGR - AULA C5,ok
+C6,Manuela Sáenz,72,MATRIZ - AGR - AULA C6,ok
+C7,Manuela Sáenz,73,MATRIZ - AGR - AULA C7,ok
+C8,Manuela Sáenz,74,MATRIZ - AGR - AULA C8,ok
+C9,Manuela Sáenz,75,MATRIZ - AGR - AULA C9,ok
+D1,Manuela Sáenz,76,MATRIZ - AGR - AULA D1,ok
+D2,Manuela Sáenz,65,MATRIZ - AGR - AULA D2,ok
+D3,Manuela Sáenz,77,MATRIZ - AGR - AULA D3,ok
+D4,Manuela Sáenz,78,MATRIZ - AGR - AULA D4,ok
+D5,Manuela Sáenz,79,MATRIZ - AGR - AULA D5,ok
+D6,Manuela Sáenz,80,MATRIZ - AGR - AULA D6,ok
+D7,Manuela Sáenz,286,MATRIZ - AGR - AULA D7,ok
+D8,Manuela Sáenz,81,MATRIZ - AGR - LABORATORIO DE COMPUTACIÓN D8,confirmar
+D9,Manuela Sáenz,46,MATRIZ - AGR - LABORATORIO DE COMPUTACIÓN D9,confirmar
+D10,Manuela Sáenz,82,MATRIZ - AGR - AULA D10,ok
+D11,Manuela Sáenz,66,MATRIZ - AGR - AULA D11,ok
+D12,Manuela Sáenz,47,MATRIZ - AGR - AULA D12,ok
+D13,Manuela Sáenz,222,MATRIZ - AGR - AULA D13,ok
+Taller_3,Manuela Sáenz,44,MATRIZ - AGR - AULA TALLER 3,ok
+Taller_4,Manuela Sáenz,45,MATRIZ - AGR - AULA TALLER 4,ok
+L-01,Sede Latacunga,298,LATACUNGA - AULA 01,ok
+L-02,Sede Latacunga,299,LATACUNGA - AULA 02,ok
+L-03,Sede Latacunga,300,LATACUNGA - AULA 03,ok
+L-04,Sede Latacunga,301,LATACUNGA - AULA 04,ok
+L-05,Sede Latacunga,344,LATACUNGA - AULA 05,ok
+L-06,Sede Latacunga,345,LATACUNGA - AULA 06,ok
+L-07,Sede Latacunga,351,LATACUNGA - AULA 07,ok
+L-08,Sede Latacunga,358,LATACUNGA - AULA 08,ok
+L-CAMARA,Sede Latacunga,347,LATACUNGA - CAMARA GESELL,ok
+L-COMPUTO,Sede Latacunga,346,LATACUNGA - LABORATORIO DE COMPUTACIÓN,ok
+L-TALLER,Sede Latacunga,343,LATACUNGA - TALLER DE MAQUETERIA,ok
+111,Simón Bolívar,284,MATRIZ - SB - AULA 111,ok
+203,Simón Bolívar,228,MATRIZ - SB - AULA 203,ok
+204,Simón Bolívar,229,MATRIZ - SB - AULA 204,ok
+205,Simón Bolívar,230,MATRIZ - SB - AULA 205,ok
+207,Simón Bolívar,232,MATRIZ - SB - LABORATORIO DE COMPUTACIÓN 207,ok (única opción con 207)
+208,Simón Bolívar,233,MATRIZ - SB - LABORATORIO DE COMPUTACIÓN 208,ok (única opción con 208; el PDF dice TIPO LABORATORIOS)
+209,Simón Bolívar,234,MATRIZ - SB - AULA 209,ok
+210,Simón Bolívar,235,MATRIZ - SB - AULA 210,ok
+302,Simón Bolívar,236,MATRIZ - SB - AULA 302,ok
+303,Simón Bolívar,237,MATRIZ - SB - AULA 303,ok
+304,Simón Bolívar,238,MATRIZ - SB - AULA 304,ok
+305,Simón Bolívar,239,MATRIZ - SB - AULA 305,ok
+306,Simón Bolívar,240,MATRIZ - SB - AULA 306,ok
+307,Simón Bolívar,241,MATRIZ - SB - AULA 307,ok
+308,Simón Bolívar,242,MATRIZ - SB - AULA 308,ok
+309,Simón Bolívar,243,MATRIZ - SB - AULA 309,ok
+310,Simón Bolívar,244,MATRIZ - SB - AULA 310,ok
+QT-ES-1,Eugenio Espejo,288,QUITO - AULA 1-ESPECIALIDAD EN SALUD,ok
+QT-ES-2,Eugenio Espejo,289,QUITO - AULA 2-ESPECIALIDAD EN SALUD,ok
+QT-ES-3,Eugenio Espejo,290,QUITO - AULA 3-ESPECIALIDAD EN SALUD,ok
+QT-ES-4,Eugenio Espejo,291,QUITO - AULA 4-ESPECIALIDAD EN SALUD,ok
+QT-ES-5,Eugenio Espejo,292,QUITO - AULA 5-ESPECIALIDAD EN SALUD,ok
+QT-ES-6,Eugenio Espejo,293,QUITO - AULA 6-ESPECIALIDAD EN SALUD,ok
+QT-ES-7,Eugenio Espejo,294,QUITO - AULA 7-ESPECIALIDAD EN SALUD,ok
+QT-ES-8,Eugenio Espejo,295,QUITO - AULA 8-ESPECIALIDAD EN SALUD,ok
+QT-ES-9,Eugenio Espejo,296,QUITO - AULA 9-ESPECIALIDAD EN SALUD,ok
+QT-ES-10,Eugenio Espejo,297,QUITO - AULA 10-ESPECIALIDAD EN SALUD,ok
+QT-A1,Eugenio Espejo,116,QUITO - AULA A1,ok
+QT-A2,Eugenio Espejo,117,QUITO - AULA A2,ok
+QT-A3,Eugenio Espejo,118,QUITO - AULA A3,ok
+QT-A4,Eugenio Espejo,119,QUITO - AULA A4,ok
+QT-A5,Eugenio Espejo,147,QUITO - AULA A5 CLUB DE MÚSICA,ok
+QT-A6,Eugenio Espejo,120,QUITO - AULA A6,ok
+QT-A7,Eugenio Espejo,121,QUITO - AULA A7,ok
+QT-A11,Eugenio Espejo,125,QUITO - AULA A11,ok
+QT-B1,Eugenio Espejo,105,QUITO - AULA B1,ok
+QT-B2,Eugenio Espejo,106,QUITO - AULA B2,ok
+QT-B3,Eugenio Espejo,107,QUITO - AULA B3,ok
+QT-B4,Eugenio Espejo,108,QUITO - AULA B4,ok
+QT-B5,Eugenio Espejo,109,QUITO - AULA B5,ok
+QT-B6,Eugenio Espejo,110,QUITO - AULA B6,ok
+QT-B7,Eugenio Espejo,111,QUITO - AULA B7,ok
+QT-B8,Eugenio Espejo,112,QUITO - AULA B8,ok
+QT-B9,Eugenio Espejo,113,QUITO - AULA B9,ok
+QT-B10,Eugenio Espejo,114,QUITO - AULA B10,ok
+QT-B11,Eugenio Espejo,115,QUITO - AULA B11,ok
+QT-C1,Eugenio Espejo,93,QUITO - AULA C1,ok
+QT-C2,Eugenio Espejo,94,QUITO - AULA C2,ok
+QT-C3,Eugenio Espejo,95,QUITO - AULA C3,ok
+QT-C4,Eugenio Espejo,96,QUITO - AULA C4,ok
+QT-C5,Eugenio Espejo,97,QUITO - AULA C5,ok
+QT-C6,Eugenio Espejo,98,QUITO - AULA C6,ok
+QT-C7,Eugenio Espejo,99,QUITO - AULA C7,ok
+QT-C8,Eugenio Espejo,100,QUITO - AULA C8,ok
+QT-C9,Eugenio Espejo,101,QUITO - AULA C9,ok
+QT-C10,Eugenio Espejo,102,QUITO - AULA C10,ok
+QT-C11,Eugenio Espejo,103,QUITO - AULA C11,ok
+QT-C12,Eugenio Espejo,104,QUITO - AULA C12,ok
+QT-D1,Eugenio Espejo,85,QUITO - D1,ok
+QT-D2,Eugenio Espejo,86,QUITO - AULA D2,ok
+QT-D3,Eugenio Espejo,87,QUITO - D3,ok
+QT-D4,Eugenio Espejo,88,QUITO - D4,ok
+QT-D5,Eugenio Espejo,89,QUITO - D5,ok
+QT-D6,Eugenio Espejo,90,QUITO - D6,ok
+QT-D7,Eugenio Espejo,91,QUITO - D7,ok
+QT-D8,Eugenio Espejo,92,QUITO - D8,ok
+QT-E1,Eugenio Espejo,148,QUITO - AULA E1,ok
+QT-E2,Eugenio Espejo,155,QUITO - AULA E2,ok
+QT-E3,Eugenio Espejo,348,QUITO - AULA E3,ok
+QT-E5,Eugenio Espejo,349,QUITO - AULA E5,ok
+QT-F10,Eugenio Espejo,135,QUITO - F10,ok
+QT-F11,Eugenio Espejo,154,QUITO - AULA F11,ok
+QT-G1,Eugenio Espejo,145,QUITO - AULA G1,ok
+QT-G2,Eugenio Espejo,350,QUITO - AULA G2,ok
+QT-EST-1,Eugenio Espejo,361,QUITO - ESTACION 1,ok
+QT-EST-2,Eugenio Espejo,362,QUITO - ESTACION 2,ok
+QT-EST-3,Eugenio Espejo,363,QUITO - ESTACION 3,ok
+QT-EST-4,Eugenio Espejo,364,QUITO - ESTACION 4,ok
+QT-EST-5,Eugenio Espejo,365,QUITO - ESTACION 5,ok
+QT-EST-6,Eugenio Espejo,366,QUITO - ESTACION 6,ok
+QT-EST-7,Eugenio Espejo,367,QUITO - ESTACION 7,ok
+QT-EST-8,Eugenio Espejo,369,QUITO - ESTACION 8,ok
+QT-EST-9,Eugenio Espejo,370,QUITO - ESTACION 9,ok
+QT-EST-10,Eugenio Espejo,368,QUITO - ESTACION 10,ok
+QT-EST-11,Eugenio Espejo,371,QUITO - ESTACION 11,ok
+QT-H1,Eugenio Espejo,156,QUITO - H1,ok
+QT-H2,Eugenio Espejo,157,QUITO - H2,ok
+QT-H3,Eugenio Espejo,158,QUITO - H3,ok
+QT-H10,Eugenio Espejo,165,QUITO - H10,ok
+QT-H11,Eugenio Espejo,166,QUITO - H11,ok
+QT-H12,Eugenio Espejo,167,QUITO - H12,ok
+QT-H13,Eugenio Espejo,168,QUITO - H13,ok
+QT-H14,Eugenio Espejo,169,QUITO - H14,ok
+QT-H15,Eugenio Espejo,170,QUITO - H15,ok
+QT-H16,Eugenio Espejo,171,QUITO - H16,ok
+QT-H17,Eugenio Espejo,172,QUITO - H17,ok
+QT-H18,Eugenio Espejo,173,QUITO - H18,ok
+QT-H19,Eugenio Espejo,174,QUITO - H19,ok
+QT-H20,Eugenio Espejo,178,QUITO - H20,ok
+QT-H21,Eugenio Espejo,179,QUITO - H21,ok
+QT-H22,Eugenio Espejo,181,QUITO - H22,ok
+QT-H23,Eugenio Espejo,184,QUITO - H23,ok
+QT-H24,Eugenio Espejo,185,QUITO - H24,ok
+QT-H25,Eugenio Espejo,187,QUITO - H25,ok
+QT-H26,Eugenio Espejo,188,QUITO - H26,ok
+QT-H27,Eugenio Espejo,190,QUITO - H27,ok
+QT-H28,Eugenio Espejo,192,QUITO - H28,ok
+QT-H29,Eugenio Espejo,193,QUITO - H29,ok
+QT-H30,Eugenio Espejo,195,QUITO - H30,ok
+QT-H31,Eugenio Espejo,210,QUITO - H31,ok
+QT-H32,Eugenio Espejo,211,QUITO - H32,ok
+QT-H4,Eugenio Espejo,159,QUITO - H4,ok
+QT-H5,Eugenio Espejo,160,QUITO - H5,ok
+QT-H6,Eugenio Espejo,161,QUITO - H6,ok
+QT-H7,Eugenio Espejo,162,QUITO - H7,ok
+QT-H8,Eugenio Espejo,163,QUITO - H8,ok
+QT-H9,Eugenio Espejo,164,QUITO - H9,ok
+QT-I1,Eugenio Espejo,176,QUITO - I1,ok
+QT-I2,Eugenio Espejo,177,QUITO - I2,ok
+QT-I3,Eugenio Espejo,180,QUITO - I3,ok
+QT-I4,Eugenio Espejo,182,QUITO - I4,ok
+QT-I5,Eugenio Espejo,183,QUITO - I5,ok
+QT-I6,Eugenio Espejo,186,QUITO - I6,ok
+QT-I7,Eugenio Espejo,189,QUITO - I7,ok
+QT-I8,Eugenio Espejo,191,QUITO - I8,ok
+QT-I9,Eugenio Espejo,194,QUITO - I9,ok
+QT-I10,Eugenio Espejo,196,QUITO - I10,ok
+QT-I11,Eugenio Espejo,197,QUITO - I11,ok
+QT-J1,Eugenio Espejo,198,QUITO - J1,ok
+QT-J2,Eugenio Espejo,199,QUITO - J2,ok
+QT-J3,Eugenio Espejo,200,QUITO - J3,ok
+QT-J4,Eugenio Espejo,201,QUITO - J4,ok
+QT-J5,Eugenio Espejo,202,QUITO - J5,ok
+QT-J6,Eugenio Espejo,203,QUITO - J6,ok
+QT-J7,Eugenio Espejo,204,QUITO - J7,ok
+QT-J8,Eugenio Espejo,205,QUITO - J8,ok
+QT-J9,Eugenio Espejo,206,QUITO - J9,ok
+QT-J10,Eugenio Espejo,207,QUITO - J10,ok
+QT-J11,Eugenio Espejo,208,QUITO - J11,ok
+QT-J12,Eugenio Espejo,209,QUITO - J12,ok
+QT-LAB-8,Eugenio Espejo,143,QUITO - LABORATORIO 8,ok
+QT-LAB-A10,Eugenio Espejo,124,QUITO - LABORATORIO A10 FOTOGRAFÍA,ok
+QT-LAB-A8,Eugenio Espejo,122,QUITO - LABORATORIO A8 AUDIO,ok
+QT-LAB-A9,Eugenio Espejo,123,QUITO - LABORATORIO A9 REDES,ok
+QT-GESELL,Eugenio Espejo,212,QUITO - LABORATORIO CÁMARA GESELL,ok
+QT-LC-1,Eugenio Espejo,136,QUITO - LABORATORIO COMPUTACIÓN 1,ok
+QT-LC-2,Eugenio Espejo,137,QUITO - LABORATORIO COMPUTACIÓN 2,ok
+QT-LC-3,Eugenio Espejo,138,QUITO - LABORATORIO COMPUTACIÓN 3,ok
+QT-LC-4,Eugenio Espejo,139,QUITO - LABORATORIO COMPUTACIÓN 4,ok
+QT-LC-5,Eugenio Espejo,140,QUITO - LABORATORIO COMPUTACIÓN 5,ok
+QT-LC-6,Eugenio Espejo,141,QUITO - LABORATORIO COMPUTACIÓN 6,ok
+QT-LC-7,Eugenio Espejo,142,QUITO - LABORATORIO COMPUTACIÓN 7,ok
+QT-LAB-BIOQ,Eugenio Espejo,127,QUITO - LABORATORIO DE BIOQUÍMICA,ok
+QT-LAB-MORF1,Eugenio Espejo,126,QUITO - LABORATORIO DE CIENCIAS MORFOLÓGICAS 1,ok
+QT-LAB-MORF2,Eugenio Espejo,285,QUITO - LABORATORIO DE CIENCIAS MORFOLÓGICAS 2,ok
+QT-LAB-FISIO,Eugenio Espejo,360,QUITO - LABORATORIO DE FISIOLOGÍA,ok
+QT-LAB-GENET,Eugenio Espejo,129,QUITO - LABORATORIO DE GENÉTICA Y BIOLOGÍA MOLECULAR,ok
+QT-LAB-HISTO,Eugenio Espejo,130,QUITO - LABORATORIO DE HISTOLOGÍA,ok
+QT-LAB-MICRO,Eugenio Espejo,133,QUITO - LABORATORIO DE MICROBIOLOGÍA PARASITOLOGÍA E INMUNOLOGÍA,ok
+QT-LAB-SALUDMEN,Eugenio Espejo,359,QUITO - LABORATORIO DE SALUD MENTAL,ok
+QT-SIM-1,Eugenio Espejo,132,QUITO - LABORATORIO SIMULACIÓN 1,ok
+QT-SIM-2,Eugenio Espejo,131,QUITO - LABORATORIO SIMULACIÓN 2,ok
+QT-PROC-1,Eugenio Espejo,128,QUITO - SALA DE PROCEDIMIENTOS 1,ok
+QT-PROC-2,Eugenio Espejo,134,QUITO - SALA DE PROCEDIMIENTOS 2,ok
+QT-PROC-3,Eugenio Espejo,146,QUITO - SALA DE PROCEDIMIENTOS 3,ok

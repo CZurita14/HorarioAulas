@@ -27,6 +27,8 @@ services:
       - ADMIN_PASSWORD=${ADMIN_PASSWORD:?Definí ADMIN_PASSWORD en un archivo .env o en el entorno antes de levantar}
       - JWT_SECRET=${JWT_SECRET:?Definí JWT_SECRET en un archivo .env o en el entorno antes de levantar}
       - DATA_DIR=/app/data
+      # Opcional: vacía = integración automática por JSON apagada.
+      - INTEGRACION_API_KEY=${INTEGRACION_API_KEY:-}
     volumes:
       # Ya no es la fuente de los datos (eso es la base de datos ahora),
       # pero cada publicación igual escribe acá una copia de respaldo

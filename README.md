@@ -1,17 +1,16 @@
 # Horarios por Aula
 
-> **Rama `produccion`.** Esta rama tiene backend + panel de administrador y
-> está pensada para el servidor propio (ver `DEPLOY.md`). El QR ya impreso
-> apunta a Render, que sigue sirviendo la rama `main` (sin backend, sitio
-> 100% estático) — no fusionar `produccion` ahí hasta que Render (o el
-> dominio del QR) se mueva al servidor con backend.
+> **Ramas del repositorio** (desde el 26-nov-2026):
 >
-> **Rama `base-datos-postgres`** (esta rama, sobre `produccion`): agrega la
-> opción de guardar los horarios en PostgreSQL en vez de archivos JSON
-> sueltos — pensada para el servidor propio, de cara a sumar los campus
-> Simón Bolívar y Parque Tecnológico Santa Rosa en Ambato, y los nuevos de
-> Quito y Latacunga. Ver `back/db/README.md`.
-> La demo en Render sigue sin base de datos (JSON), no cambia nada ahí.
+> - **`Horarios_General`**: la rama de trabajo y de despliegue. Backend +
+>   panel de administrador + PostgreSQL con todos los campus (Manuela Sáenz,
+>   Simón Bolívar, Sede Latacunga y Eugenio Espejo – Quito), QR y letreros
+>   de cada sede, e integración automática de horarios por JSON
+>   (`back/db/integracion/`). El servidor propio debe correr esta rama (ver
+>   `DEPLOY.md` y `back/db/README.md`).
+> - **`main`**: versión estática original (sin backend), que sigue sirviendo
+>   el QR viejo desde Render. No fusionar `Horarios_General` ahí mientras
+>   ese QR siga apuntando a Render.
 
 Reemplaza el flujo QR → SharePoint → PDF por una página web que muestra automáticamente
 la clase en curso y la siguiente en cada aula, más un horario completo navegable por día.

@@ -121,6 +121,17 @@ async function publicarAula(id, datos, usuarioAdminId) {
       [usuarioAdminId ?? null, aulaId]
     );
 
+    // Una edición manual invalida la huella de la integración automática,
+    // para que el próximo envío automático vuelva a aplicarse aunque sea
+    // idéntico al anterior. En una base sin la migración 001 la columna no
+    // existe: el savepoint evita que eso aborte la publicación.
+    await client.query('SAVEPOINT limpiar_huella');
+    try {
+      await client.query('UPDATE aula SET sync_hash = NULL WHERE id = $1', [aulaId]);
+    } catch {
+      await client.query('ROLLBACK TO SAVEPOINT limpiar_huella');
+    }
+
     await client.query('COMMIT');
   } catch (err) {
     await client.query('ROLLBACK');

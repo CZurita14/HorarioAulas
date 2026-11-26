@@ -1,7 +1,7 @@
 # Blueprint de PRUEBAS para el feature de base de datos (rama
-# base-datos-postgres) — proyecto Render aparte ("horariopruebas"), con su
+# Horarios_General) — proyecto Render aparte ("horariopruebas"), con su
 # propia Postgres gestionada por Render. No toca ni reemplaza el Blueprint
-# real de producción (ese sigue en la rama `produccion`, sin esta base de
+# real de producción (antes rama `produccion`, sin esta base de
 # datos) — es solo para validar multi-campus/Quito/Latacunga en una URL
 # pública antes de llevarlo al servidor propio. Ver DEPLOY.md.
 databases:
@@ -18,7 +18,7 @@ services:
     name: horarios-api-pruebas
     runtime: docker
     repo: https://github.com/CZurita14/HorarioAulas
-    branch: base-datos-postgres
+    branch: Horarios_General
     dockerfilePath: ./back/server/Dockerfile
     dockerContext: .
     plan: free
@@ -47,7 +47,7 @@ services:
     name: horarios-front-pruebas
     runtime: docker
     repo: https://github.com/CZurita14/HorarioAulas
-    branch: base-datos-postgres
+    branch: Horarios_General
     dockerfilePath: ./Dockerfile
     dockerContext: .
     plan: free

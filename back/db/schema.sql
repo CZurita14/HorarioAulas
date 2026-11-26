@@ -35,6 +35,14 @@ CREATE TABLE IF NOT EXISTS aula (
   -- QR por accidente, aunque tengan el mismo nombre visible.
   codigo_qr  TEXT NOT NULL UNIQUE,
   capacidad  INTEGER,
+  -- ID del aula en el sistema de reportes de la universidad (el número al
+  -- final del selector, ej. "MATRIZ - AGR - AULA A1 - 37" -> 37). Es la
+  -- llave con la que llega el JSON de integración; ver back/db/integracion/.
+  id_origen  INTEGER UNIQUE,
+  -- Control de la integración: huella del último horario aplicado y fecha
+  -- de generación de ese envío (para ignorar repetidos y envíos viejos).
+  sync_hash         TEXT,
+  sync_generado_en  TIMESTAMPTZ,
   UNIQUE (campus_id, nombre)
 );
 
@@ -72,5 +80,7 @@ CREATE TABLE IF NOT EXISTS publicacion_log (
   usuario_admin_id  INTEGER REFERENCES usuario_admin(id),
   aula_id           INTEGER NOT NULL REFERENCES aula(id),
   publicado_en      TIMESTAMPTZ NOT NULL DEFAULT now(),
-  nombre_pdf        TEXT
+  nombre_pdf        TEXT,
+  -- 'admin' (panel) o 'integracion' (JSON automático).
+  origen            TEXT NOT NULL DEFAULT 'admin'
 );

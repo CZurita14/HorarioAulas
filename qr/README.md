@@ -5,7 +5,7 @@ app. Cada uno apunta a `https://horarios-front.onrender.com/?aula=<ID>` —
 ver `back/README.md` para cómo se arma esa URL por aula.
 
 > **Esta URL es temporal** (demo gratuita de Render para la rama
-> `produccion`, sin disco persistente). Cuando la app se mude al servidor
+> `Horarios_General`, sin disco persistente). Cuando la app se mude al servidor
 > propio de la universidad con su dominio final (ver `DEPLOY.md`), hay que
 > regenerar estos QR y los de `letreros_individuales/` una sola vez con la
 > URL definitiva.
@@ -19,6 +19,8 @@ de aulas de campus distintos:
   en una sola hoja.
 - `Campus Simon Bolivar/`: las 17 aulas del campus Simón Bolívar.
 - `Sede Latacunga/`: las 11 aulas del campus Sede Latacunga.
+- `Eugenio Espejo/`: las 148 aulas del campus Eugenio Espejo (Quito), con
+  código `QT-…`.
 
 Dentro de cada subcarpeta: `QR_<ID>.png` es la tarjeta individual de esa
 aula, lista para imprimir y pegar en la puerta.

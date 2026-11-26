@@ -9,6 +9,7 @@ const os = require('os');
 
 const datos = require('./datos');
 const auth = require('./auth');
+const integracion = require('./integracion');
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -24,7 +25,10 @@ if (!JWT_SECRET) {
 
 const upload = multer({ dest: os.tmpdir(), limits: { fileSize: 15 * 1024 * 1024 } });
 
-app.use(express.json());
+// La ruta de integración trae su propio parser (envíos con todas las aulas
+// superan el límite de 100 KB por defecto).
+const jsonGeneral = express.json();
+app.use((req, res, next) => (req.path.startsWith('/api/integracion/') ? next() : jsonGeneral(req, res, next)));
 app.use(cookieParser());
 
 const DIAS_VALIDOS = new Set(['lunes', 'martes', 'miercoles', 'jueves', 'viernes', 'sabado', 'domingo']);
@@ -174,6 +178,54 @@ app.post('/api/admin/publicar', requireAdmin, async (req, res) => {
     console.error('Error al publicar:', err.message);
     res.status(500).json({ error: 'No se pudo publicar el horario: ' + err.message });
   }
+});
+
+// --- Integración automática (sistema de reportes -> horarios) -------------
+// Formato y uso: back/db/integracion/README.md. Requiere DATA_SOURCE=bd y la
+// variable INTEGRACION_API_KEY; sin ella la integración queda apagada.
+
+const INTEGRACION_API_KEY = process.env.INTEGRACION_API_KEY || '';
+const DATA_DIR_RESPALDO = process.env.DATA_DIR || path.join(__dirname, '..', 'data');
+
+function requireIntegracion(req, res, next) {
+  if (datos.DATA_SOURCE !== 'bd') {
+    return res.status(503).json({ error: 'La integración solo está disponible con DATA_SOURCE=bd.' });
+  }
+  if (!INTEGRACION_API_KEY) {
+    return res.status(503).json({ error: 'La integración está desactivada (falta INTEGRACION_API_KEY en el servidor).' });
+  }
+  if (!integracion.claveValida(req.get('X-Api-Key'), INTEGRACION_API_KEY)) {
+    return res.status(401).json({ error: 'Clave de integración inválida.' });
+  }
+  next();
+}
+
+app.post('/api/integracion/horarios', requireIntegracion, express.json({ limit: '20mb' }), async (req, res) => {
+  const errores = integracion.validarEnvio(req.body);
+  if (errores.length) {
+    return res.status(400).json({ error: 'El JSON no cumple el formato; no se aplicó nada.', errores: errores.slice(0, 100) });
+  }
+  try {
+    res.json(await integracion.aplicarEnvio(require('./db'), req.body, DATA_DIR_RESPALDO));
+  } catch (err) {
+    console.error('Integración: error al aplicar el envío:', err.message);
+    res.status(500).json({ error: 'No se pudo aplicar el envío: ' + err.message });
+  }
+});
+
+app.get('/api/integracion/estado', requireIntegracion, async (req, res) => {
+  try {
+    res.json(await integracion.estado(require('./db')));
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// JSON mal formado en la ruta de integración: respuesta clara en vez del HTML de Express.
+app.use((err, req, res, next) => {
+  if (err.type === 'entity.parse.failed') return res.status(400).json({ error: 'El cuerpo no es JSON válido.' });
+  if (err.type === 'entity.too.large') return res.status(413).json({ error: 'El envío supera el tamaño máximo (20 MB).' });
+  next(err);
 });
 
 app.listen(PORT, () => {

@@ -15,13 +15,13 @@ está dockerizada y probada — este documento es el paso a paso para subirla.
 
 ## 2. Traer el código
 
-**Importante:** este servidor debe correr la rama `produccion`, no `main`.
+**Importante:** este servidor debe correr la rama `Horarios_General`, no `main`.
 `main` es la versión sin backend/panel de admin que sigue sirviendo el QR
 ya impreso desde Render — no tiene las variables de entorno ni el
 backend que este documento configura, así que no funciona para esto.
 
 ```bash
-git clone -b produccion https://github.com/CZurita14/HorarioAulas.git
+git clone -b Horarios_General https://github.com/CZurita14/HorarioAulas.git
 cd HorarioAulas
 ```
 
@@ -29,8 +29,8 @@ Si ya estaba clonado antes, actualizar:
 
 ```bash
 cd HorarioAulas
-git checkout produccion
-git pull origin produccion
+git checkout Horarios_General
+git pull origin Horarios_General
 ```
 
 ## 3. Configurar las credenciales
@@ -137,13 +137,13 @@ necesitan saber:
 
 ## 8. Actualizar en el futuro
 
-Cuando haya cambios nuevos en `produccion` (código, diseño, etc. — **no**
+Cuando haya cambios nuevos en `Horarios_General` (código, diseño, etc. — **no**
 hace falta esto para los horarios que suba el admin desde el panel, eso
 ya queda guardado sin redeploy):
 
 ```bash
 cd HorarioAulas
-git pull origin produccion
+git pull origin Horarios_General
 docker compose up -d --build
 ```
 
@@ -171,7 +171,7 @@ cd HorarioAulas
 git status back/data/     # ver qué aulas cambiaron desde el último commit
 git add back/data/
 git commit -m "Actualizar horarios publicados desde el panel de admin"
-git push origin produccion
+git push origin Horarios_General
 ```
 
 **Respaldo completo de la base de datos** (recomendado, ej. semanal):
@@ -209,7 +209,7 @@ solo para mirarla funcionando.
 
 1. En el [dashboard de Render](https://dashboard.render.com), **New +** →
    **Blueprint**.
-2. Conectar el repo `CZurita14/HorarioAulas` y elegir la rama `produccion`.
+2. Conectar el repo `CZurita14/HorarioAulas` y elegir la rama `Horarios_General`.
    Render detecta automáticamente `render.yaml` (en la raíz del repo) y
    propone crear dos servicios: `horarios-api` y `horarios-front`.
 3. Antes de confirmar, Render pide un valor para `ADMIN_PASSWORD` (la
@@ -238,7 +238,7 @@ app en sí):
   Para que lo publicado quede permanente hace falta un disco (plan pago de
   Render) o el servidor propio del paso a paso de arriba.
 
-## Demo de pruebas en Render, con base de datos (rama `base-datos-postgres`)
+## Demo de pruebas en Render, con base de datos (rama `Horarios_General`)
 
 Para probar el feature de base de datos (multi-campus, Quito, Latacunga)
 en una URL pública, sin tocar la demo de arriba ni el servidor real de la
@@ -248,7 +248,7 @@ cuando se termine de probar.
 1. En el [dashboard de Render](https://dashboard.render.com), **New +** →
    **Blueprint**.
 2. Conectar el repo `CZurita14/HorarioAulas` y elegir la rama
-   `base-datos-postgres`. Render detecta `render.yaml` y propone 3
+   `Horarios_General`. Render detecta `render.yaml` y propone 3
    recursos: la base `horarios-pruebas-db` (Postgres) y los servicios
    `horarios-api-pruebas` / `horarios-front-pruebas`.
 3. Antes de confirmar, Render pide `ADMIN_PASSWORD` — escribir una. Dejar

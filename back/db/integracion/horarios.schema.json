@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://horarios.indoamerica.edu.ec/schema/horarios-v1.json",
+  "title": "Horarios por aula — formato de integración v1",
+  "description": "Foto completa del horario de una o más aulas. Por cada aula incluida, sus sesiones reemplazan por completo las que el sistema tenga cargadas. Las aulas que no vienen en el archivo no se tocan.",
+  "type": "object",
+  "required": [
+    "version",
+    "periodo",
+    "generadoEn",
+    "aulas"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "description": "Versión del formato. Hoy siempre 1.",
+      "const": 1
+    },
+    "origen": {
+      "description": "Sistema que generó el archivo (informativo).",
+      "type": "string"
+    },
+    "periodo": {
+      "description": "Periodo académico, tal como aparece en el reporte (ej. B26).",
+      "type": "string",
+      "pattern": "^[A-Z0-9]{2,10}$"
+    },
+    "generadoEn": {
+      "description": "Fecha y hora de generación, ISO 8601 con zona horaria. Sirve para ignorar envíos más viejos que el último aplicado.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "aulas": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/aula"
+      }
+    }
+  },
+  "$defs": {
+    "aula": {
+      "type": "object",
+      "required": [
+        "idOrigen",
+        "sesiones"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "idOrigen": {
+          "description": "ID numérico del aula en el sistema de reportes (el número que aparece al final en el selector, ej. 'MATRIZ - AGR - LABORATORIO DE COMPUTACIÓN B8 - 62' → 62). Es la llave de cruce: el sistema de horarios lo traduce a su código de QR con la tabla de equivalencias.",
+          "type": "integer",
+          "minimum": 1
+        },
+        "codigo": {
+          "description": "Opcional. Código del QR en el sistema de horarios (ej. B8). Si viene, debe coincidir con el que corresponde a idOrigen en la tabla de equivalencias.",
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,20}$"
+        },
+        "campus": {
+          "description": "Opcional. Se deduce de idOrigen; si viene, debe coincidir.",
+          "enum": [
+            "Manuela Sáenz",
+            "Simón Bolívar",
+            "Parque Tecnológico Santa Rosa",
+            "Eugenio Espejo",
+            "Sede Latacunga"
+          ]
+        },
+        "nombre": {
+          "description": "Nombre completo del aula en el sistema de reportes, ej. 'MATRIZ - AGR - LABORATORIO DE COMPUTACIÓN B8' (informativo).",
+          "type": "string"
+        },
+        "tipo": {
+          "description": "AULAS, LABORATORIOS, etc. (informativo).",
+          "type": "string"
+        },
+        "capacidad": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "sesiones": {
+          "description": "Todas las clases del aula en el periodo. Lista vacía = el aula queda sin clases.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sesion"
+          }
+        }
+      }
+    },
+    "sesion": {
+      "type": "object",
+      "required": [
+        "dia",
+        "horaInicio",
+        "horaFin",
+        "carrera",
+        "materia",
+        "docente",
+        "nivel",
+        "paralelo"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "dia": {
+          "description": "En minúsculas y sin tildes.",
+          "enum": [
+            "lunes",
+            "martes",
+            "miercoles",
+            "jueves",
+            "viernes",
+            "sabado",
+            "domingo"
+          ]
+        },
+        "horaInicio": {
+          "description": "24 horas, HH:MM (ej. 07:30, 13:30).",
+          "type": "string",
+          "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+        },
+        "horaFin": {
+          "description": "24 horas, HH:MM. Debe ser posterior a horaInicio (ej. 09:29).",
+          "type": "string",
+          "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+        },
+        "carrera": {
+          "type": "string",
+          "minLength": 1
+        },
+        "materia": {
+          "type": "string",
+          "minLength": 1
+        },
+        "docente": {
+          "description": "Nombre del docente, sin la modalidad. Si no hay docente asignado: POR DEFINIR.",
+          "type": "string",
+          "minLength": 1
+        },
+        "modalidad": {
+          "description": "TEORIA, PRACTICA, etc. Opcional.",
+          "type": "string"
+        },
+        "nivel": {
+          "description": "Solo el nivel, ej. 1RO, 10MO (sin 'NIVEL:').",
+          "type": "string",
+          "minLength": 1
+        },
+        "paralelo": {
+          "description": "Solo el número, ej. 01 (sin 'PARALELO').",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

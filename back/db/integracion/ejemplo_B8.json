@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "origen": "Reporte USO DE AULAS (JasperReports)",
+  "periodo": "B26",
+  "generadoEn": "2026-11-26T13:30:50-05:00",
+  "aulas": [
+    {
+      "idOrigen": 62,
+      "codigo": "B8",
+      "campus": "Manuela Sáenz",
+      "nombre": "MATRIZ - AGR - LABORATORIO DE COMPUTACIÓN B8",
+      "tipo": "LABORATORIOS",
+      "capacidad": 40,
+      "sesiones": [
+        {
+          "dia": "lunes",
+          "horaInicio": "09:30",
+          "horaFin": "11:29",
+          "carrera": "INGENIERIA INDUSTRIAL",
+          "materia": "ELECTIVA I",
+          "docente": "FERNANDO DAVID SAA TAPIA",
+          "modalidad": "TEORIA",
+          "nivel": "1RO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "lunes",
+          "horaInicio": "11:30",
+          "horaFin": "13:29",
+          "carrera": "DISEÑO GRAFICO",
+          "materia": "PROYECTO DE INTEGRACION CURRICULAR",
+          "docente": "PAULINA MAGALLY AMALUISA RENDON",
+          "modalidad": "TEORIA",
+          "nivel": "8VO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "lunes",
+          "horaInicio": "14:30",
+          "horaFin": "16:29",
+          "carrera": "INGENIERIA EN TECNOLOGIAS DE LA INFORMACION",
+          "materia": "CALCULO DIFERENCIAL",
+          "docente": "CARLOS MIGUEL LEGON PEREZ",
+          "modalidad": "TEORIA",
+          "nivel": "2DO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "lunes",
+          "horaInicio": "16:30",
+          "horaFin": "17:29",
+          "carrera": "MEDICINA",
+          "materia": "BIOESTADISTICA",
+          "docente": "JAIME WLADIMIR ANGAMARCA IGUAGO",
+          "modalidad": "PRACTICA",
+          "nivel": "3RO",
+          "paralelo": "02"
+        },
+        {
+          "dia": "martes",
+          "horaInicio": "07:30",
+          "horaFin": "08:29",
+          "carrera": "ENFERMERIA",
+          "materia": "BIOESTADISTICA",
+          "docente": "FABIAN RAMIRO REVELO AGUILAR",
+          "modalidad": "TEORIA",
+          "nivel": "5TO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "martes",
+          "horaInicio": "09:30",
+          "horaFin": "11:29",
+          "carrera": "ODONTOLOGIA",
+          "materia": "CULTURA Y PRACTICA DIGITAL",
+          "docente": "PATRICIO GUSTAVO LARA ALVAREZ",
+          "modalidad": "TEORIA",
+          "nivel": "1RO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "martes",
+          "horaInicio": "12:30",
+          "horaFin": "14:29",
+          "carrera": "INGENIERIA INDUSTRIAL",
+          "materia": "ANALISIS DE DATOS Y ESTADISTICA PARA",
+          "docente": "MARIA BELEN RUALES MARTINEZ",
+          "modalidad": "TEORIA",
+          "nivel": "3RO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "martes",
+          "horaInicio": "14:30",
+          "horaFin": "16:29",
+          "carrera": "INGENIERIA EN TECNOLOGIAS DE LA INFORMACION",
+          "materia": "ESTADISTICA",
+          "docente": "JUAN CARLOS CHERREZ ARROBA",
+          "modalidad": "TEORIA",
+          "nivel": "3RO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "martes",
+          "horaInicio": "16:30",
+          "horaFin": "18:29",
+          "carrera": "INGENIERIA EN TECNOLOGIAS DE LA INFORMACION",
+          "materia": "INTERACCION HOMBRE MAQUINA",
+          "docente": "FATIMA ADRIANA AVILES CASTILLO",
+          "modalidad": "TEORIA",
+          "nivel": "3RO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "miercoles",
+          "horaInicio": "08:30",
+          "horaFin": "10:29",
+          "carrera": "DISEÑO DE MEDIOS INTERACTIVOS",
+          "materia": "CULTURA Y PRACTICA DIGITAL",
+          "docente": "PATRICIO GUSTAVO LARA ALVAREZ",
+          "modalidad": "TEORIA",
+          "nivel": "1RO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "miercoles",
+          "horaInicio": "10:30",
+          "horaFin": "12:29",
+          "carrera": "INGENIERIA INDUSTRIAL",
+          "materia": "LOGISTICA Y CADENA DE SUMINISTRO",
+          "docente": "EDUARDO SANTIAGO TENEDA RAMOS",
+          "modalidad": "TEORIA",
+          "nivel": "5TO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "miercoles",
+          "horaInicio": "12:30",
+          "horaFin": "14:29",
+          "carrera": "INGENIERIA INDUSTRIAL",
+          "materia": "ANALISIS DE DATOS Y ESTADISTICA PARA",
+          "docente": "MARIA BELEN RUALES MARTINEZ",
+          "modalidad": "TEORIA",
+          "nivel": "3RO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "miercoles",
+          "horaInicio": "14:30",
+          "horaFin": "16:29",
+          "carrera": "INGENIERIA EN TECNOLOGIAS DE LA INFORMACION",
+          "materia": "CALCULO DIFERENCIAL",
+          "docente": "CARLOS MIGUEL LEGON PEREZ",
+          "modalidad": "TEORIA",
+          "nivel": "2DO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "miercoles",
+          "horaInicio": "16:30",
+          "horaFin": "18:29",
+          "carrera": "INGENIERIA EN TECNOLOGIAS DE LA INFORMACION",
+          "materia": "CALCULO INTEGRAL",
+          "docente": "LUIS GABRIEL ORTIZ ARMENDARIZ",
+          "modalidad": "TEORIA",
+          "nivel": "3RO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "jueves",
+          "horaInicio": "07:30",
+          "horaFin": "08:29",
+          "carrera": "ENFERMERIA",
+          "materia": "METODOLOGIA DE INVESTIGACION",
+          "docente": "JESSY MARICELA DELGADO JIMENEZ",
+          "modalidad": "TEORIA",
+          "nivel": "4TO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "jueves",
+          "horaInicio": "10:30",
+          "horaFin": "12:29",
+          "carrera": "INGENIERIA INDUSTRIAL",
+          "materia": "OPTIMIZACION DE SISTEMAS INDUSTRIALES CON",
+          "docente": "OLGA MARISOL NARANJO MANTILLA",
+          "modalidad": "TEORIA",
+          "nivel": "6TO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "jueves",
+          "horaInicio": "12:30",
+          "horaFin": "14:29",
+          "carrera": "INGENIERIA INDUSTRIAL",
+          "materia": "SISTEMAS INTEGRADOS",
+          "docente": "EDWIN RAMIRO OCAÑA RAZA",
+          "modalidad": "TEORIA",
+          "nivel": "9NO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "jueves",
+          "horaInicio": "14:30",
+          "horaFin": "16:29",
+          "carrera": "INGENIERIA EN TECNOLOGIAS DE LA INFORMACION",
+          "materia": "ARQUITECTURA DE COMPUTADORAS",
+          "docente": "FATIMA ADRIANA AVILES CASTILLO",
+          "modalidad": "TEORIA",
+          "nivel": "2DO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "jueves",
+          "horaInicio": "16:30",
+          "horaFin": "17:29",
+          "carrera": "INGENIERIA EN TECNOLOGIAS DE LA INFORMACION",
+          "materia": "INTERACCION HOMBRE MAQUINA",
+          "docente": "FATIMA ADRIANA AVILES CASTILLO",
+          "modalidad": "TEORIA",
+          "nivel": "3RO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "viernes",
+          "horaInicio": "08:30",
+          "horaFin": "11:29",
+          "carrera": "INGENIERIA INDUSTRIAL",
+          "materia": "PROGRAMACION Y PENSAMIENTO",
+          "docente": "ANDREA PATRICIA SANCHEZ ZUMBA",
+          "modalidad": "TEORIA",
+          "nivel": "1RO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "viernes",
+          "horaInicio": "11:30",
+          "horaFin": "12:29",
+          "carrera": "PSICOLOGIA CLINICA",
+          "materia": "MATEMATICAS",
+          "docente": "CARLOS ALBERTO ESPINOSA PINOS",
+          "modalidad": "TEORIA",
+          "nivel": "1RO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "viernes",
+          "horaInicio": "14:30",
+          "horaFin": "16:29",
+          "carrera": "MECATRONICA",
+          "materia": "DIBUJO PARA INGENIERIA",
+          "docente": "FERNANDO DAVID SAA TAPIA",
+          "modalidad": "TEORIA",
+          "nivel": "2DO",
+          "paralelo": "01"
+        },
+        {
+          "dia": "viernes",
+          "horaInicio": "16:30",
+          "horaFin": "17:29",
+          "carrera": "INGENIERIA EN TECNOLOGIAS DE LA INFORMACION",
+          "materia": "ESTADISTICA",
+          "docente": "JUAN CARLOS CHERREZ ARROBA",
+          "modalidad": "TEORIA",
+          "nivel": "3RO",
+          "paralelo": "01"
+        }
+      ]
+    }
+  ]
+}

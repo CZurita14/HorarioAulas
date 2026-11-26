@@ -139,3 +139,10 @@ usar las herramientas propias de PostgreSQL:
 ```bash
 docker compose exec postgres pg_dump -U horarios horarios_aulas > respaldo.sql
 ```
+
+## Integración automática por JSON
+
+El sistema de reportes puede enviar los horarios en JSON sin pasar por PDF ni
+por el panel: endpoint `POST /api/integracion/horarios`, tabla de
+equivalencias por `aula.id_origen` y migración `integracion/001_integracion_json.sql`.
+Ver `integracion/README.md`.
